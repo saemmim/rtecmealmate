@@ -17,7 +17,7 @@ async function processReceiptImage(imageBuffer) {
 	// Sharp reads the scanned image directly from its buffer, resizes it without
 	// forcing a new height, converts it to WebP, and writes it to disk.
 	const resizedImage = await sharp(imageBuffer)
-		.resize({ width: 2000 })
+		.resize({ width: 1080 })
 		.webp({ quality: 80 })
 		.toBuffer();
 
